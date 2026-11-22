@@ -26,3 +26,7 @@ the lab, and the cast of characters.
 | 2026-10-11 | [Issue #005 — Week of 10/05/26](./issue-005.md) | Weekly paper |
 | 2026-10-17 | [Issue #006 — Week of 10/12/26](./issue-006.md) | Weekly paper |
 | 2026-10-24 | [Issue #007 — The Week Bulma Left Home](./issue-007.md) | Weekly paper |
+| 2026-11-02 | [Issue #008 — Week of 10/27/26](./issue-008-factual.md) | Weekly paper |
+| 2026-11-02 | [Issue #008 - Narrative — Week of 10/27/26](./issue-008-narrative.md) | Weekly paper narrative |
+| 2026-11-22 | [Issue #009 — Week of 11/16/26](./issue-009-factual.md) | Weekly paper |
+| 2026-11-22 | [Issue #009 - Narrative — Week of 11/16/26](./issue-009-narrative.md) | Weekly paper narrative |
