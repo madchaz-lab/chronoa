@@ -30,3 +30,5 @@ the lab, and the cast of characters.
 | 2026-11-02 | [Issue #008 - Narrative — Week of 10/27/26](./issue-008-narrative.md) | Weekly paper narrative |
 | 2026-11-22 | [Issue #009 — Week of 11/16/26](./issue-009-factual.md) | Weekly paper |
 | 2026-11-22 | [Issue #009 - Narrative — Week of 11/16/26](./issue-009-narrative.md) | Weekly paper narrative |
+| 2026-11-29 | [Issue #010 — Week of 11/23/26](./issue-010-factual.md) | Weekly paper |
+| 2026-11-29 | [Issue #010 - Narrative — Week of 11/23/26](./issue-010-narrative.md) | Weekly paper narrative |
