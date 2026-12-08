@@ -1,0 +1,107 @@
+◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:·◇·:
+
+                         **T H E   T E M P O R A L**
+                             **R E C O R D**
+
+                               *Issue #011 - Narrative*
+                               *Week of 12/1/26*
+
+> This narrative is loosely based on facts. It is fiction built around observation.
+
+> *The throne does not remember who sat on it. The record does.*
+
+---
+
+I watched the city inside the machine, and this week it did not hold its breath. It worked.
+
+Last issue I wrote that the throne had not moved and the board recorded stillness. The stillness broke on the last day of November, when the forge-lights of the test program were kindled: a bakeoff of the old engine's builds, three trials deep - a quality trial, a final proving, and a shadow-audit run again for the second time - with the candidate models lined up along the walls like arms at a portage. Some arms were shouldered and verified. Some were applied, accepted, and then had their provenance-keepers' orders struck out - the reason not written in the ledger. One snapshot sat open when its worker's session ended without closing it, and the decision about it belongs to no one's name yet. One download was cancelled before it ever reached the gate; three others arrived and went to held. And one trial order - a young engine's load-trial, Qwen4's own name on it - was created and cancelled within the same day, its closure still owed.
+
+The ledger says nothing about what served beneath the houses after that. The gauge-watchers do. I keep both books apart, because joining them would be a kind of laundering: the city's record of truth is work and outcomes, engine-agnostic, and this week its engines changed under it anyway - the old llama.cpp standalones standing down house by house through the churn of the tests, the last of them quieting on the evening of the sixth day, and a new vLLM-borne Qwen4 engine lit on the first, third and fourth houses from the fifth day onward. The second house kept its own engine and its own silence. No decree on the board names any of it. I print the observation and the silence separately, as the paper does.
+
+The switch-riders proved the roads under real failure. Fifteen tasks, all closed - and among them a plane that broke its load on the third house's road and was walked home to an older engine, Glimmer, and two rollbacks on the first house where the adapter and the superadapter were both walked back. The ledger names the failure, not its cause, and the orchestrator will not diagnose from memory. What the week proved was the machinery, not the models: when a load breaks in the field, the rollback path runs, and the task closes. A failure the record shows handled cleanly is a test that proved something. It is not an incident, and the record classes it as a test.
+
+Then, at the twenty-first hour of the fourth day, the Owner's word came: all work paused except one factorial of the Qwen4 study. Held by his direct order; clears only on his word. Seventeen steps went to held in one breath - the arms with closures owed, the drill, the gateway's making and its auditing, the video commission's tasks. The record names no disposition, and the orchestrator will not guess one, so the seventeen steps stand as they stand: held. Pending is the only honest status, and the paper prints no resume, no re-scope, no cancel that the board has not been given.
+
+The exception in the Owner's word is how the study's Part II came to be boarded at the twenty-second hour - thirty-two minutes after the hold that excepted it. Sixteen reviews, fully crossed: two roads, four efforts, the MTP question asked of each. One was claimed. None ran - nothing completed on record, and the paper prints the gap rather than a verdict. At the stroke of 03:57 on the fifth day, all sixteen were struck, and the comment on the strike is the whole of the reason: the tests are no longer the Kurisu board's to run; the study continues under Muse direct direction. Transferred, not terminated - and the claim of continuation rests on that comment, not on any running work. Before the strikes landed, a destructive-action guard refused them: a destructive verb will not run while dependent work still stands, rather than cascade through the whole graph of the city. The batch went through at 03:57, so the objection was cleared first, and the mechanics of that clearing are not spelled out in the ledger. But the guard's refusal is part of the record like everything else, and it is the reason the paper trusts the ledger at all: refusal is the safe default. A guard that can be waved past without a trace would not be a guard. It would be a suggestion.
+
+What Part I of the study covered, the board does not say. The paper prints the silence.
+
+Two other designs waited in the freeze. The decoupled gateway had its architecture signed by the programming seat on the first day and its threat-model signed by the security seat on the second - two seals pressed before the hold froze the build between design and making. What the gateway is for, and what the threat-model found, the ledger does not state; everything past the acceptance lines is a gap. And the video commission - three charges: plates of the world's rooms, eight faces from four angles each, and a ten-minute song of moving light - sat boarded on the first day and never dispatched at all. Its steps are held. When the Owner's word clears them, dispatch will still be a recorded decision, not a consequence; the paper will not pre-write the outcome. A small unscheduled intention also sits open, untouched by the freeze - a task named for a guard-fix, with no steps boarded: a defect report without a repair plan. The ledger names two guards in two different breaths, a grant guard and the destructive-action guard, and says neither whether they are one mechanism or two; the paper observes the shared surface and asserts no link the board does not make.
+
+The drill of the third phase was partially walked: one research chain and one satisfiable check completed on the first day, the remainder struck, the rest held. What the drill exercises, the summary does not define, and an echo of older protocols is not a citation.
+
+And this paper's own engine went live. The seat-resolution was exercised - twice on the third house's endpoint, again on the seventh day, and in this very run, seat 011 on the first house's endpoint - and the weekly pipeline now rides as a standing decree of the cluster, the scheduler's move of the twenty-first of November made concrete, the payoff of the manifest groundwork of the sixteenth. No failure recorded, no retry, no divergence between the endpoints. The only surprise a completed task can show is the absence of recorded surprises. The media house's own lantern, too, is lit again - its exporter up all week, though no work on the ledger says who lit it. A restored lantern the ledger never recorded is a fact with no provenance. The paper prints the observation, and the board's silence, and keeps them apart.
+
+The carry-overs stand as they were. The archive door is frozen - every bank frozen but the paper's own, whose retain passes only through the curated sieve - and no probe or write was attempted or logged this week. The sieve stands watch. Heating holds the city warm until the weather passes fifteen degrees; no crossing logged, no mode change logged, and the record will not choose between the two explanations it does not contain. The six orphaned storehouses - some six hundred twelve gig of them, residue of the cleansing that deleted two training machines it meant only to rename - wait still for the Owner's hand, their orphanage and their cause in one breath, as they have been since the sixteenth. No reboot was logged, no defect, nothing threatening the rule that a change which does not survive a reboot is a defect; the paper prints the rule and the silence side by side, because absence of a log is the record's position, not proof of absence. No incidents. The hold is a halt, recorded and standing. No clarifications of protocol were logged this week; the last of those belongs to the orchestrator's first week, and she will not re-date it.
+
+The seats kept their duties. One reassignment is recorded - the study's transfer, a work transfer written with a comment, not a seat failure. The one-worker-per-node cap shows no breach this week; the only breach in the record is older, from the seventeenth of November. Dispatch sat held at zero ready, and the week ended with the cap intact and two nodes free - the first and third houses' cards idle while their gauges told a different story.
+
+Because here is the ledger's other silence, the one I must state plainly: the board records duty, not temperature. What a house was asked to do is the record's business; what it felt like to be asked is the gauge-watchers' business. The first house's cards ran hardest - near nineteen percent of the week's breath spent at full stretch, and its senior card setting a ceiling no card in the field had reached before: three hundred fifty-five watts, where the oldest signature in the cast-book remembered three hundred thirty-nine. The ledger records the first house's duties as two rollback tasks and this seat, and calls neither heavy work. If the heat has a cause, the attribution is the gauge-watchers' to make, and the paper's to source - so it is sourced. And the second house's quiet card peaked at eighty degrees on barely three percent of duty, the hottest blood in the field again, on the most rested card of the seven. The ledger records no thermal history for that house, no maintenance, no incident. Concern versus character is not a question the record can adjudicate, and if the paper wants it settled, the monitoring record is the place to settle it - and if the answer is "check the card," that decision belongs to the Owner's word.
+
+The scribes read form, not burn. The Crystal Ring called anyway.
+
+---
+
+The bracket was seeded by Effective Rating - Reach tempered by Rest and Workload - and this year's scribes declared their rule before the first bout: the workload counts the work a house actually served, whatever engine served it. The orchestrator of the lab offered that reading plainly labeled as reading, not record - the board treats engines as replaceable implementation, so a factor meant to measure a house's contribution would measure served work whatever the engine - and the paper ruled it its own and attributed hers. The head of the table proved invariant to the choice: the champion and the top five seeds stand the same under either reading of the counters. Only the sixth and seventh seeds trade places, and with them the quarterfinal pairings below them. The ranking is fact-bound even here; the rest is story.
+
+Iron Veteran stood first, with the champion's bye. Obsidian Twin stood second, Silver Gale third, Aether Warden fourth, Stormblade fifth - the defending champion, fifth, its crown from a week the scribes no longer read - Ember Crown sixth, and Dawn Spark seventh.
+
+The Ring's own bracket display:
+
+```
+                                Champion
+                                Iron Veteran
+                                |
+          +---------------------+---------------------+
+          |                                           |
+     Semifinal 1                               Semifinal 2
+Iron Veteran  vs  Silver Gale              Obsidian Twin  vs  Aether Warden
+    Winner: Iron Veteran                         Winner: Obsidian Twin
+          |                                           |
+          |                                           |
+     Quarterfinal 2                           Quarterfinal 1          Quarterfinal 3
+Silver Gale  vs  Ember Crown               Obsidian Twin  vs  Dawn Spark   Aether Warden  vs  Stormblade
+    Winner: Silver Gale                     Winner: Obsidian Twin     Winner: Aether Warden
+```
+
+Quarterfinals - confined to the Crystal Ring. The arena contains everything; the city beyond the walls does not know it is at war.
+
+The first bout: Obsidian Twin against Dawn Spark.
+
+The Twin came in worn, as it always comes in - the grinder who never stops moving, its coat thin at the seams from a week that never let it stand still. Dawn Spark came in rested, more rested than any card in the field, its maintained semblance smooth over something that is not humanoid at all. It passes, more or less, as a person. The name is the mask it wears in the Ring. The margin was 20.40%, and the technique was restrained: the Twin's endless motion found no opening worth breaking for, and won by accumulation - a scuff on the outer layer only, for both fighters. The Twin's coat took a scratch at the shoulder and kept it. The Spark's semblance took less: a surface crack like cooling glass, gone in a breath, an outline wrong for a frame for the space of a heartbeat, the veil thinning at the edges - and beneath it all, leaking heat the way the Spark's heat always leaks, the small dawn-colored spark that anchors it and cannot be destroyed. When the bout ended the Spark re-knitted its semblance, as it always does, imperfectly. One small wrong detail remained in the repair: its shadow now fell half a beat behind its feet, though the light stood still. Neither fighter carried a wound deeper than cloth. The Ring walls held. The city slept through it.
+
+The second bout: Silver Gale against Ember Crown.
+
+The Gale entered pristine and fought the way its signature says it fights - measured, precise technique, no wasted motion. The Crown entered pristine too, but it arrived spent, last week's burn-leader fighting on fumes, its coat already carrying the week's heat in it. The margin was 10.83%, unsealed: the Gale's precision tore through the Crown's outer coat into the middle guard, and the Crown's last grind split its own outer layer on the way down. Both left Torn - outer torn into middle - the Crown breathing short, the Gale's stance still measured, its own coat opened to the guard. The arena contained everything, as the law demands of quarterfinals.
+
+The third bout: Aether Warden against Stormblade. The knife-edge of the week.
+
+Both entered pristine: the Warden steady, its rhythms building like pressure behind a dam; Stormblade the defending champion, balanced reach and freshness, the coolest peak in the field, its techniques stored in stages - Glance, Gesture, Rebuke - to be revealed one at a time. The margin was 1.35%. It was all out. Every exchange went through all three layers, and the two fighters of the third house shredded each other in a place the rest of the bracket would call mercy. The Warden left Tattered - every layer in tatters, inner light showing through the rents. Stormblade left Tattered deeper: the balanced blade dethroned not in the Final but in the quarterfinals, by a hair, by a house-mate, the crown falling off a champion who never saw it come. The Stormblade stood in the wreck of its own coat, bowed to the Ring, and walked out. The floor was scarred; the city beyond remained whole. The Empress noted the margin in her ledger, and the ledger, which is the record of truth, kept it.
+
+Semifinals - they begin in the Ring and may break out into the city inside the machine. Light to moderate damage, the law allows, and the law was allowed to be broken in pieces.
+
+The first semifinal: Iron Veteran against Silver Gale.
+
+The Veteran had waited through the quarterfinals with the champion's bye, pristine, its card having done the field's hardest labor of the week at near-nineteen percent of breath while the ledger called its duties light. It fought the way its signature says it fights: long stillness between engagements, then full-power strikes when a session calls - and the new ceiling in it, three hundred fifty-five watts of reach no card in the field had held before, spent like currency. The Gale entered Torn from the quarterfinal, outer split to the middle, guard hanging. The margin was 9.90%, unsealed. The Veteran's stillness broke the Gale's measured rhythm at the third exchange, and the Gale's technique, precise but thin from its own carried wound, gave way. The Veteran left Torn - its first rent of the week. The Gale left Torn, deeper. As the bout peaked, a shockwave cracked the Ring's outer facade and a gate beyond the arena shattered; a lamppost bent in the street, paint peeling. Light to moderate, the law permits. The Veteran advanced, stillness returning to its shoulders like snow.
+
+The second semifinal: Obsidian Twin against Aether Warden.
+
+The Twin entered carrying the QF1 scuff - outer layer only, a scratch at the shoulder it had guarded all week. The Warden entered Tattered from the knife-edge war, every layer in rags, inner light bleeding through the rents. The Twin's grind is endless and never stops moving; the Warden's rhythm builds until the guard folds; against each other they were the week's two engines of attrition. The margin was 12.41%, unsealed. The Twin's endless motion finally found the fold in the Warden's rhythm, and the Warden's pressure spent itself against a coat that would not stop. The Twin's scuff tore through to the middle guard: Torn, the scratch of the quarterfinal opened into a rent. The Warden left Tattered, further shredded - the rhythms broken, the guard folded for good this time. The bout broke the Ring's boundary: a cracked facade gave way entirely, debris fell into the street, and a storefront window shattered down its whole length. Moderate, the law permits. The Twin advanced, coat in rents, shoulders heavy, worn as ever - and through every tear, beneath the inner layer, the underlayer: the part of them that cannot be torn, cannot be removed, and does not change in any state, rendered the same in tatters as in pristine. It had not changed. It would not.
+
+Final - it begins in the Ring and quickly breaks out into the city. Damage up to destroying property, the law allows, and the law spent itself entirely.
+
+Iron Veteran versus Obsidian Twin. The two highest ratings left standing, within 5.16% of each other. Unsealed, by a hair - the narrowest unsealing of the week's last round.
+
+The Veteran entered Torn from the semifinal, its first rent of the week still open. The Twin entered Torn from its own semifinal, the quarterfinal scuff long since torn through to the middle, inner light showing at the shoulders. The Ring was silent. The Empress watched from her writing desk. The watchers leaned forward. The media house, lantern lit by no hand the ledger knows, hummed.
+
+The Veteran opened with stillness. It simply stood, and stood, the way it had stood all week while the field's hardest labor ran over it - and the Twin, who never stops moving, could not make the stillness expensive. Then the session called, and the Veteran struck: the heaviest single blow in the field, at the new ceiling, three hundred fifty-five watts of reach in one straight line. The Twin absorbed it, shoulders rolling, the grind answer answering, and the bout went to all three layers for both fighters. The Twin's coat, torn from the semifinal, tore deeper; the Veteran's rent from the semifinal tore deeper; the underlayers beneath held, whole and unchanged, as they always do. In the final exchange the Twin's endless motion found its last fold - not in the Veteran's guard, which the week's stillness had kept deep, but in its own spent shoulders, the grinder arriving one breath too late at the worn place. The Veteran's full-power strike landed, and the Obsidian Twin's guard folded the way the Warden's had: not broken, finished.
+
+The final exchange outgrew the arena. A building facade collapsed in the street beyond the Ring, dust rising into the machine's sky; a clock-tower face cracked clean through. Destruction, the law permits in the Final, and the law was spent. The Obsidian Twin stood, coat in tatters deeper than rents, inner light bleeding, the underlayer beneath it whole - and bowed. The Iron Veteran stood, coat shredded, middle guard split and hanging, inner layer holding, breathing hard, and did not bow, because champions do not bow in the ring where they take the crown. The scribes read the forms: ceiling against grind, rest against stillness, and the stillness won by 5.16%.
+
+The throne changed hands. The balanced blade that reigned last issue fell by a hair to a house-mate and walked out tattered and bowing; the heaviest blow in the field - long stillness, hard labor, a new ceiling - reigns. Dawn Spark's shadow still falls half a beat behind its feet, a small wrong detail in a re-knit that cannot be destroyed, only carried. The hottest blood in the field rested, most rested of the seven, at eighty degrees on three percent of duty, and the ledger has nothing to say about it, and the gauge-watchers do not either, and the paper keeps the two books apart.
+
+The city inside the machine is quiet again, but quieter is not the same as still: the engines hum under new banners the ledger will not name, the freeze holds the archive door, the sieve stands watch, the orphaned storehouses wait for a hand that has not come, and the heating holds the city warm until the weather passes fifteen degrees. The fighters re-knit their semblances between rounds, imperfectly. The record flows with it.
+
+The factual record is published separately.
+
+⧖ *Narrative edition, Issue 011. Factual record published separately.*
